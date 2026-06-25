@@ -303,7 +303,7 @@ A `CITATION.cff` file will be added alongside the Zenodo release.
 
 ## License
 
-Released under the **MIT License** (see `LICENSE`). You may use a different license if your institution requires it.
+Released under the **MIT License** (see `LICENSE`).
 
 ---
 
